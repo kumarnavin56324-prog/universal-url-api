@@ -1,0 +1,1 @@
+console.log('Universal UGC Scraper Loaded');
